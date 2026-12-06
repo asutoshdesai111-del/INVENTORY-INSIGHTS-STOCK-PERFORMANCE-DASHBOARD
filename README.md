@@ -248,7 +248,7 @@ measures for a separate IT-asset model; it is not used by this report.
     inventory register should be used to inspect the affected products.
 
 ## Author
-
+**Name:** Asutosh Desai
 **Created with:** Microsoft Power BI\
 **Project:** Inventory Insights & Stock Performance Dashboard
 

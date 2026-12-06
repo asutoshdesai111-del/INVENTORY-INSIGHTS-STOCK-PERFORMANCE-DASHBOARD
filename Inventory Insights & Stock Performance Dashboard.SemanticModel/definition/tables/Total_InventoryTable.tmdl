@@ -1,0 +1,232 @@
+table Total_InventoryTable
+	lineageTag: 0ce94cc0-8436-415c-81ab-457751d58e15
+
+	measure 'Total Products' = DISTINCTCOUNT('Total_InventoryTable'[Product_ID])
+		formatString: 0
+		lineageTag: d8872b07-64ef-456c-9a42-b31f83b2a57c
+
+	measure 'Total Closing Stock' = SUM('Total_InventoryTable'[Closing_Stock])
+		formatString: 0
+		lineageTag: b62098ae-7ea7-4c1e-bf07-3bbf862c4c2c
+
+	measure 'Total Inventory Value' = SUM('Total_InventoryTable'[Inventory_Value_INR])
+		lineageTag: af6f945e-4e4e-49a7-83fa-495e524d7f33
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Product Quantity' = SUM('Total_InventoryTable'[Product_Quantity])
+		formatString: 0
+		lineageTag: 389cf967-ace4-4e97-88b7-fad9135a5f96
+
+	measure 'Available Products' =
+			
+			CALCULATE(
+			    COUNTROWS('Total_InventoryTable'),
+			    FILTER(
+			        'Total_InventoryTable',
+			        'Total_InventoryTable'[Closing_Stock]
+			            > 'Total_InventoryTable'[Reorder_Level]
+			    )
+			)
+		formatString: 0
+		lineageTag: 37182d95-5e72-4b86-b00f-8f8ed9a7a7f0
+
+	measure 'Reorder Required' = ```
+			
+			CALCULATE(
+			    COUNTROWS('Total_InventoryTable'),
+			    'Total_InventoryTable'[Stock_Status] = "Reorder Required"
+			)
+			
+			```
+		formatString: 0
+		lineageTag: a55b9d99-3805-4b4b-ab81-c5629401120b
+
+	measure 'Stock Priority No.' =
+			RANKX(
+			    ALLSELECTED('Total_InventoryTable'[Product_ID]),
+			    CALCULATE(MIN('Total_InventoryTable'[Closing_Stock])),
+			    , ASC, DENSE
+			)
+			formatString: 0
+
+	measure 'Inventory at Reorder Level (₹)' =
+			SUMX(
+			    FILTER(
+			        'Total_InventoryTable',
+			        'Total_InventoryTable'[Closing_Stock] <= 'Total_InventoryTable'[Reorder_Level]
+			    ),
+			    'Total_InventoryTable'[Inventory_Value_INR]
+			)
+			formatString: #,##0.00
+
+	column Record_ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b00efac-cae6-4c4a-adcb-2c145c4b899c
+		summarizeBy: none
+		sourceColumn: Record_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b4083bf2-ad2d-4457-94e2-e76bfa303814
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 1d5cd764-8c74-4c23-bd96-059ece06fda9
+			defaultHierarchy: LocalDateTable_05a03c01-0f63-431f-b95a-ab8b8f7d0d65.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Product_ID
+		dataType: string
+		lineageTag: 75eca2d5-72ce-432f-90a4-791f5716c555
+		summarizeBy: none
+		sourceColumn: Product_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product_Name
+		dataType: string
+		lineageTag: e91c7d7f-1062-4a6b-9043-a62f426dd1a7
+		summarizeBy: none
+		sourceColumn: Product_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Product_Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: f69f9720-edb7-4ee7-8d1d-b74490be609f
+		summarizeBy: sum
+		sourceColumn: Product_Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 17aad5a1-860f-4cc5-8a3a-0f7663fa961c
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: 80bb157a-35d2-42b0-ab6b-4321a8f431f6
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	column Warehouse
+		dataType: string
+		lineageTag: dc5934ee-9b5f-4a0d-9144-20cda2252142
+		summarizeBy: none
+		sourceColumn: Warehouse
+
+		annotation SummarizationSetBy = Automatic
+
+	column Supplier
+		dataType: string
+		lineageTag: ad9796ca-f032-4cd9-9db8-f5e0bcb252dc
+		summarizeBy: none
+		sourceColumn: Supplier
+
+		annotation SummarizationSetBy = Automatic
+
+	column Closing_Stock
+		dataType: int64
+		formatString: 0
+		lineageTag: e6607dca-9bab-4e3f-9f46-14f4d7054c9f
+		summarizeBy: sum
+		sourceColumn: Closing_Stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reorder_Level
+		dataType: int64
+		formatString: 0
+		lineageTag: 68e2f947-e096-48d0-838a-5b225e63b2f5
+		summarizeBy: sum
+		sourceColumn: Reorder_Level
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit_Cost_INR
+		dataType: double
+		lineageTag: 1467cf96-ecc6-4254-8fca-847205a8cd1c
+		summarizeBy: sum
+		sourceColumn: Unit_Cost_INR
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Inventory_Value_INR
+		dataType: double
+		lineageTag: 65fbfe4f-8f1f-4935-8fe9-2e26863b5859
+		summarizeBy: sum
+		sourceColumn: Inventory_Value_INR
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Stock_Status
+		dataType: string
+		lineageTag: 87bfe52a-4702-4170-914b-566646bbfca2
+		summarizeBy: none
+		sourceColumn: Stock_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month-Year = ```
+			
+			FORMAT(
+			    'Total_InventoryTable'[Date],
+			    "MMM yyyy"
+			)
+			
+			```
+		lineageTag: 023ebcbe-b4e4-4697-9806-547bca544344
+		summarizeBy: none
+		sortByColumn: 'Month Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Sort' = ```
+			
+			YEAR('Total_InventoryTable'[Date]) * 100
+			+ MONTH('Total_InventoryTable'[Date])
+			
+			```
+		formatString: 0
+		lineageTag: 8e4baddc-0f70-488c-b381-c6a26504f498
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Total_InventoryTable = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\ASUTOSH\Downloads\Inventory_500_Records_With_Quantity.xlsx"), null, true),
+				    InventoryTable_Table = Source{[Item="InventoryTable",Kind="Table"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(InventoryTable_Table,{{"Record_ID", Int64.Type}, {"Date", type date}, {"Product_ID", type text}, {"Product_Name", type text}, {"Product_Quantity", Int64.Type}, {"Category", type text}, {"Region", type text}, {"Warehouse", type text}, {"Supplier", type text}, {"Closing_Stock", Int64.Type}, {"Reorder_Level", Int64.Type}, {"Unit_Cost_INR", type number}, {"Inventory_Value_INR", type number}, {"Stock_Status", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

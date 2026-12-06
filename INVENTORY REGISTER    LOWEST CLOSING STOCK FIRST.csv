@@ -1,0 +1,501 @@
+﻿Record_ID,Product_ID,Product_Name,Category,Supplier,Region,Warehouse,Product_Quantity,Closing_Stock,Reorder_Level,Stock_Status,Inventory_Value_INR
+1,P1001,Mouse 1,IT Hardware,GlobalTech,East,Bangalore_WH,114,329,44,Available,7554655.92
+2,P1002,Router 2,IT Hardware,SmartSys,West,Mumbai_WH,71,249,49,Available,8897574.27
+3,P1003,Laptop 3,Peripherals,DataHub,East,Delhi_WH,127,204,93,Available,989495.88
+4,P1004,Router 4,Storage,SmartSys,North,Chennai_WH,166,117,86,Available,687640.59
+5,P1005,Laptop 5,Software,GlobalTech,South,Mumbai_WH,107,387,89,Available,26153518.05
+6,P1006,Laptop 6,Networking,GlobalTech,North,Bangalore_WH,164,82,40,Available,409719.56
+7,P1007,Server 7,Peripherals,SmartSys,East,Kolkata_WH,50,95,99,Reorder Required,3211026.6
+8,P1008,Desktop 8,Networking,DataHub,South,Bangalore_WH,17,373,40,Available,18511926.59
+9,P1009,Router 9,Peripherals,GlobalTech,North,Mumbai_WH,77,404,50,Available,1463914.2
+10,P1010,Monitor 10,Networking,TechSupplier,West,Bangalore_WH,178,449,40,Available,23330789.83
+11,P1011,Switch 11,Storage,ITMart,South,Mumbai_WH,63,71,76,Reorder Required,4035824.6
+12,P1012,SSD 12,Software,ITMart,East,Chennai_WH,94,17,75,Reorder Required,958626.94
+13,P1013,Desktop 13,Storage,ITMart,North,Mumbai_WH,65,176,84,Available,8981199.04
+14,P1014,Laptop 14,Storage,ITMart,South,Kolkata_WH,73,326,45,Available,17328477.84
+15,P1015,Server 15,IT Hardware,DataHub,East,Mumbai_WH,164,372,75,Available,9399379.8
+16,P1016,Printer 16,Networking,SmartSys,West,Kolkata_WH,101,460,48,Available,15868127.8
+17,P1017,Keyboard 17,Peripherals,ITMart,North,Mumbai_WH,35,462,64,Available,1025695.44
+18,P1018,SSD 18,Networking,GlobalTech,East,Bangalore_WH,98,407,47,Available,25343438.23
+19,P1019,Switch 19,IT Hardware,DataHub,North,Bangalore_WH,118,479,29,Available,17287799.76
+20,P1020,Laptop 20,IT Hardware,GlobalTech,West,Delhi_WH,66,52,57,Reorder Required,3413044.96
+21,P1021,Laptop 21,Peripherals,ITMart,East,Kolkata_WH,62,201,65,Available,1784658.9
+22,P1022,Keyboard 22,IT Hardware,DataHub,South,Bangalore_WH,91,393,60,Available,26883711.27
+23,P1023,Mouse 23,Storage,SmartSys,North,Bangalore_WH,113,341,44,Available,16109975.53
+24,P1024,Monitor 24,Software,GlobalTech,South,Chennai_WH,177,388,43,Available,23770206.96
+25,P1025,Laptop 25,Storage,ITMart,South,Mumbai_WH,198,247,98,Available,6582545.06
+26,P1026,Monitor 26,Peripherals,SmartSys,West,Chennai_WH,83,104,95,Available,4437115.28
+27,P1027,Router 27,IT Hardware,DataHub,South,Mumbai_WH,200,458,35,Available,13572729.24
+28,P1028,Printer 28,Peripherals,DataHub,South,Kolkata_WH,70,272,26,Available,2957757.92
+29,P1029,Printer 29,IT Hardware,ITMart,East,Delhi_WH,51,489,56,Available,20751125.76
+30,P1030,SSD 30,Software,GlobalTech,West,Chennai_WH,56,147,40,Available,9843183.21
+31,P1031,Switch 31,IT Hardware,TechSupplier,South,Bangalore_WH,200,185,25,Available,8668598.65
+32,P1032,Printer 32,IT Hardware,TechSupplier,West,Delhi_WH,54,165,45,Available,6426019.05
+33,P1033,Desktop 33,Peripherals,TechSupplier,South,Chennai_WH,194,304,72,Available,15274242.88
+34,P1034,SSD 34,IT Hardware,GlobalTech,North,Chennai_WH,125,305,96,Available,18493385.25
+35,P1035,SSD 35,Software,ITMart,East,Kolkata_WH,150,60,59,Available,3214874.4
+36,P1036,Monitor 36,Storage,GlobalTech,South,Chennai_WH,70,102,73,Available,7282070.7
+37,P1037,Server 37,Storage,SmartSys,East,Delhi_WH,100,469,36,Available,1634113.25
+38,P1038,Router 38,IT Hardware,SmartSys,South,Chennai_WH,198,171,34,Available,2495146.5
+39,P1039,Keyboard 39,Networking,GlobalTech,West,Bangalore_WH,151,368,23,Available,24751908.16
+40,P1040,Switch 40,Peripherals,TechSupplier,South,Bangalore_WH,71,65,31,Available,2304734.25
+41,P1041,Keyboard 41,Storage,GlobalTech,West,Chennai_WH,58,440,36,Available,16915637.2
+42,P1042,Keyboard 42,Software,ITMart,West,Kolkata_WH,93,247,69,Available,4751385.86
+43,P1043,SSD 43,Networking,GlobalTech,North,Bangalore_WH,141,326,24,Available,2653281.4
+44,P1044,Keyboard 44,Networking,DataHub,East,Mumbai_WH,70,161,27,Available,8506415.68
+45,P1045,Printer 45,Networking,GlobalTech,South,Mumbai_WH,53,476,94,Available,18431286.44
+46,P1046,Laptop 46,Software,DataHub,West,Mumbai_WH,159,304,81,Available,7969113.76
+47,P1047,Printer 47,Storage,ITMart,South,Mumbai_WH,58,325,40,Available,8735424.75
+48,P1048,Monitor 48,IT Hardware,DataHub,South,Mumbai_WH,70,430,52,Available,26152634.4
+49,P1049,Router 49,Software,GlobalTech,West,Kolkata_WH,90,321,25,Available,7068336.54
+50,P1050,Monitor 50,Storage,GlobalTech,East,Mumbai_WH,178,193,73,Available,2421752.42
+51,P1051,Server 51,IT Hardware,DataHub,East,Delhi_WH,16,39,44,Reorder Required,2383192.5
+52,P1052,Router 52,Peripherals,DataHub,West,Mumbai_WH,22,271,93,Available,14947953.5
+53,P1053,Switch 53,Storage,ITMart,South,Kolkata_WH,43,348,25,Available,8533683.84
+54,P1054,Switch 54,IT Hardware,DataHub,East,Mumbai_WH,69,364,75,Available,17977435.84
+55,P1055,Laptop 55,Software,DataHub,East,Kolkata_WH,30,63,25,Available,3794569.38
+56,P1056,Printer 56,Software,TechSupplier,East,Bangalore_WH,13,9,35,Reorder Required,543620.79
+57,P1057,Mouse 57,Storage,DataHub,West,Bangalore_WH,59,112,97,Available,5941574.24
+58,P1058,Mouse 58,IT Hardware,DataHub,South,Delhi_WH,97,459,62,Available,33806529.63
+59,P1059,Laptop 59,IT Hardware,GlobalTech,South,Chennai_WH,131,86,90,Reorder Required,3858199.08
+60,P1060,Keyboard 60,Networking,GlobalTech,South,Delhi_WH,159,209,29,Available,3721052.72
+61,P1061,Printer 61,Networking,TechSupplier,West,Kolkata_WH,52,172,67,Available,7189068.52
+62,P1062,Keyboard 62,IT Hardware,SmartSys,South,Kolkata_WH,172,283,72,Available,20935751.36
+63,P1063,Server 63,IT Hardware,GlobalTech,West,Bangalore_WH,136,69,93,Reorder Required,3223279.8
+64,P1064,Printer 64,Peripherals,SmartSys,East,Bangalore_WH,30,289,57,Available,8939781.5
+65,P1065,Server 65,Software,TechSupplier,North,Mumbai_WH,7,285,35,Available,7438115.25
+66,P1066,Keyboard 66,IT Hardware,GlobalTech,North,Chennai_WH,91,70,93,Reorder Required,409879.4
+67,P1067,Desktop 67,Software,GlobalTech,East,Mumbai_WH,123,317,71,Available,14552832.83
+68,P1068,Monitor 68,Networking,ITMart,North,Bangalore_WH,131,187,80,Available,12116889.4
+69,P1069,Router 69,Software,ITMart,East,Chennai_WH,77,243,35,Available,6798615.12
+70,P1070,Switch 70,Software,TechSupplier,East,Kolkata_WH,101,424,22,Available,2316659.68
+71,P1071,Server 71,Software,TechSupplier,South,Mumbai_WH,109,4,98,Reorder Required,240530.72
+72,P1072,Laptop 72,Storage,DataHub,East,Delhi_WH,172,146,29,Available,7494247.16
+73,P1073,Laptop 73,Storage,TechSupplier,West,Mumbai_WH,156,1,32,Reorder Required,17636.7
+74,P1074,SSD 74,Software,DataHub,West,Bangalore_WH,81,39,35,Available,2609924.46
+75,P1075,Monitor 75,Networking,DataHub,West,Delhi_WH,22,485,55,Available,13543280.65
+76,P1076,Server 76,Storage,TechSupplier,North,Mumbai_WH,150,393,85,Available,6307315.95
+77,P1077,Laptop 77,IT Hardware,ITMart,West,Bangalore_WH,190,463,24,Available,14677623.19
+78,P1078,Desktop 78,Software,ITMart,South,Bangalore_WH,163,247,53,Available,18522102.69
+79,P1079,SSD 79,IT Hardware,SmartSys,North,Mumbai_WH,166,358,95,Available,25019875.36
+80,P1080,Router 80,Software,DataHub,West,Mumbai_WH,154,308,90,Available,9037105
+81,P1081,Laptop 81,Software,TechSupplier,East,Delhi_WH,68,219,45,Available,11261733.36
+82,P1082,SSD 82,Software,SmartSys,West,Bangalore_WH,10,395,82,Available,23249308.95
+83,P1083,Printer 83,Software,DataHub,West,Chennai_WH,78,137,81,Available,5110402.77
+84,P1084,Desktop 84,IT Hardware,TechSupplier,West,Kolkata_WH,53,459,43,Available,21249868.59
+85,P1085,Switch 85,Storage,ITMart,West,Chennai_WH,21,455,79,Available,12618333
+86,P1086,Laptop 86,Software,ITMart,North,Bangalore_WH,98,457,79,Available,21587880.25
+87,P1087,Mouse 87,IT Hardware,DataHub,South,Mumbai_WH,47,400,26,Available,28686852
+88,P1088,Keyboard 88,Peripherals,SmartSys,West,Delhi_WH,119,326,29,Available,19871740.76
+89,P1089,Desktop 89,Networking,SmartSys,South,Mumbai_WH,64,182,64,Available,2492055.02
+90,P1090,Router 90,Storage,SmartSys,East,Kolkata_WH,7,398,63,Available,8504997.32
+91,P1091,Laptop 91,Peripherals,ITMart,West,Chennai_WH,186,63,79,Reorder Required,962297.28
+92,P1092,Laptop 92,Software,TechSupplier,South,Delhi_WH,57,168,95,Available,2324402.64
+93,P1093,Monitor 93,Storage,ITMart,South,Delhi_WH,56,453,66,Available,11232307.14
+94,P1094,Laptop 94,IT Hardware,GlobalTech,West,Chennai_WH,53,399,30,Available,931082.46
+95,P1095,Switch 95,Storage,TechSupplier,South,Delhi_WH,167,310,58,Available,11672138.6
+96,P1096,Printer 96,Peripherals,GlobalTech,North,Mumbai_WH,85,486,78,Available,18173561.76
+97,P1097,Switch 97,IT Hardware,ITMart,East,Bangalore_WH,146,159,85,Available,1648599.45
+98,P1098,Router 98,Storage,SmartSys,West,Mumbai_WH,52,25,56,Reorder Required,39075.75
+99,P1099,Mouse 99,Software,TechSupplier,South,Delhi_WH,44,218,72,Available,10119579.62
+100,P1100,Printer 100,IT Hardware,TechSupplier,South,Bangalore_WH,24,500,38,Available,32195675
+101,P1101,Mouse 101,Peripherals,DataHub,South,Kolkata_WH,151,382,98,Available,8021969.44
+102,P1102,Router 102,Storage,DataHub,North,Chennai_WH,173,346,86,Available,25406818.06
+103,P1103,Switch 103,IT Hardware,DataHub,East,Kolkata_WH,77,153,33,Available,3736875.06
+104,P1104,Router 104,Storage,GlobalTech,North,Bangalore_WH,10,236,27,Available,13828748.04
+105,P1105,Laptop 105,Storage,TechSupplier,East,Mumbai_WH,87,469,99,Available,17006690.4
+106,P1106,Server 106,Networking,ITMart,South,Kolkata_WH,51,248,84,Available,17541578.16
+107,P1107,Router 107,Storage,DataHub,West,Kolkata_WH,60,379,66,Available,4896251.73
+108,P1108,Keyboard 108,Peripherals,SmartSys,North,Delhi_WH,160,30,29,Available,2096141.4
+109,P1109,Printer 109,Networking,GlobalTech,North,Chennai_WH,3,123,30,Available,6159115.53
+110,P1110,Laptop 110,Peripherals,SmartSys,East,Chennai_WH,111,473,66,Available,8477082.35
+111,P1111,Switch 111,Storage,ITMart,West,Delhi_WH,78,166,94,Available,1560283.8
+112,P1112,Laptop 112,IT Hardware,DataHub,East,Kolkata_WH,19,346,63,Available,4416354.38
+113,P1113,Printer 113,IT Hardware,SmartSys,West,Chennai_WH,33,483,39,Available,8530045.65
+114,P1114,Desktop 114,Software,SmartSys,North,Mumbai_WH,158,27,26,Available,1990208.61
+115,P1115,Router 115,IT Hardware,TechSupplier,North,Delhi_WH,191,109,31,Available,677458.98
+116,P1116,Printer 116,Networking,ITMart,West,Delhi_WH,190,318,57,Available,23660656.44
+117,P1117,Mouse 117,Peripherals,TechSupplier,East,Bangalore_WH,143,237,47,Available,1110098.52
+118,P1118,Printer 118,IT Hardware,ITMart,North,Kolkata_WH,99,444,74,Available,11382170.88
+119,P1119,Keyboard 119,Software,ITMart,East,Mumbai_WH,55,232,58,Available,816939.28
+120,P1120,Printer 120,Software,GlobalTech,North,Mumbai_WH,156,322,66,Available,14655752.72
+121,P1121,Mouse 121,Storage,TechSupplier,West,Bangalore_WH,162,197,48,Available,14276499.38
+122,P1122,Laptop 122,Storage,ITMart,West,Mumbai_WH,123,21,52,Reorder Required,576032.31
+123,P1123,Router 123,Peripherals,ITMart,West,Mumbai_WH,144,496,24,Available,34084619.04
+124,P1124,Monitor 124,Peripherals,DataHub,North,Kolkata_WH,159,62,87,Reorder Required,2692781.52
+125,P1125,Router 125,Peripherals,SmartSys,East,Delhi_WH,176,299,35,Available,16261677.12
+126,P1126,Mouse 126,Storage,DataHub,East,Delhi_WH,119,213,34,Available,10191579.27
+127,P1127,Mouse 127,Software,DataHub,North,Chennai_WH,10,3,25,Reorder Required,61215.75
+128,P1128,Router 128,Peripherals,TechSupplier,East,Bangalore_WH,102,279,49,Available,2180438.01
+129,P1129,SSD 129,Networking,SmartSys,North,Mumbai_WH,19,402,69,Available,14073328.56
+130,P1130,Router 130,Software,TechSupplier,West,Kolkata_WH,191,219,74,Available,3327032.67
+131,P1131,Monitor 131,Software,ITMart,East,Delhi_WH,89,245,30,Available,12692835.05
+132,P1132,Laptop 132,Software,ITMart,North,Bangalore_WH,86,53,92,Reorder Required,217084.82
+133,P1133,Switch 133,Networking,GlobalTech,West,Delhi_WH,194,73,32,Available,2872146.31
+134,P1134,Keyboard 134,IT Hardware,TechSupplier,South,Chennai_WH,147,236,41,Available,16894140.24
+135,P1135,Laptop 135,IT Hardware,DataHub,East,Mumbai_WH,177,20,79,Reorder Required,663567
+136,P1136,Server 136,Peripherals,SmartSys,South,Bangalore_WH,166,260,62,Available,4766795.8
+137,P1137,Desktop 137,Software,SmartSys,West,Delhi_WH,27,52,38,Available,1863992.52
+138,P1138,Router 138,Software,ITMart,West,Mumbai_WH,165,396,90,Available,10062847.08
+139,P1139,Laptop 139,Software,ITMart,North,Bangalore_WH,60,105,50,Available,7138658.1
+140,P1140,Printer 140,Networking,SmartSys,East,Mumbai_WH,122,263,55,Available,9700497.26
+141,P1141,Printer 141,Storage,TechSupplier,North,Bangalore_WH,74,300,79,Available,18394425
+142,P1142,Router 142,Networking,DataHub,South,Bangalore_WH,81,83,49,Available,5709912.79
+143,P1143,Router 143,Software,TechSupplier,South,Bangalore_WH,179,241,22,Available,926886
+144,P1144,Laptop 144,Storage,DataHub,East,Kolkata_WH,182,422,21,Available,22865880.1
+145,P1145,Keyboard 145,Peripherals,ITMart,North,Kolkata_WH,154,156,26,Available,2485306.2
+146,P1146,Laptop 146,Storage,TechSupplier,East,Bangalore_WH,70,298,41,Available,21192419
+147,P1147,Laptop 147,Software,TechSupplier,West,Mumbai_WH,49,219,51,Available,734900.49
+148,P1148,Switch 148,Storage,ITMart,East,Chennai_WH,72,435,94,Available,5595700.8
+149,P1149,Printer 149,Networking,SmartSys,West,Chennai_WH,101,484,24,Available,3154992.72
+150,P1150,Monitor 150,Software,TechSupplier,South,Chennai_WH,110,337,27,Available,1551055.98
+151,P1151,Laptop 151,Networking,SmartSys,North,Delhi_WH,74,360,31,Available,979196.4
+152,P1152,Switch 152,Software,ITMart,East,Kolkata_WH,2,2,99,Reorder Required,28526.44
+153,P1153,Desktop 153,Networking,TechSupplier,South,Delhi_WH,52,243,78,Available,8934718.77
+154,P1154,Mouse 154,Software,DataHub,East,Bangalore_WH,128,362,80,Available,4641614.68
+155,P1155,Monitor 155,Software,ITMart,South,Chennai_WH,90,441,28,Available,11707240.23
+156,P1156,Keyboard 156,Peripherals,SmartSys,South,Chennai_WH,158,83,64,Available,4211341.15
+157,P1157,Desktop 157,IT Hardware,DataHub,West,Bangalore_WH,3,368,45,Available,16195021.28
+158,P1158,Server 158,Peripherals,TechSupplier,West,Kolkata_WH,98,319,76,Available,14786846.25
+159,P1159,Desktop 159,Peripherals,TechSupplier,East,Chennai_WH,139,69,59,Available,3848633.7
+160,P1160,Switch 160,IT Hardware,SmartSys,South,Bangalore_WH,109,399,89,Available,16525582.5
+161,P1161,Monitor 161,Storage,TechSupplier,South,Bangalore_WH,69,269,33,Available,3899534.29
+162,P1162,Router 162,Software,TechSupplier,North,Bangalore_WH,74,324,49,Available,12650997.96
+163,P1163,Desktop 163,IT Hardware,TechSupplier,North,Delhi_WH,73,431,42,Available,30822555.55
+164,P1164,Printer 164,Storage,TechSupplier,West,Kolkata_WH,27,462,77,Available,1946355.18
+165,P1165,Router 165,IT Hardware,TechSupplier,North,Bangalore_WH,5,68,83,Reorder Required,3445761.96
+166,P1166,Mouse 166,Storage,ITMart,West,Chennai_WH,77,201,82,Available,7976966.4
+167,P1167,Printer 167,Storage,ITMart,East,Delhi_WH,170,473,66,Available,16793798.78
+168,P1168,Printer 168,IT Hardware,TechSupplier,South,Delhi_WH,2,185,29,Available,12186806.55
+169,P1169,Server 169,Peripherals,DataHub,East,Chennai_WH,76,367,74,Available,20484354.56
+170,P1170,Monitor 170,Networking,ITMart,South,Bangalore_WH,1,149,90,Available,5236691.42
+171,P1171,Printer 171,IT Hardware,SmartSys,South,Bangalore_WH,118,316,64,Available,10329651.32
+172,P1172,Printer 172,Software,GlobalTech,West,Delhi_WH,165,372,52,Available,4085091.96
+173,P1173,Printer 173,Software,DataHub,East,Bangalore_WH,63,222,85,Available,8881840.38
+174,P1174,Printer 174,IT Hardware,GlobalTech,North,Chennai_WH,20,459,99,Available,27177867.36
+175,P1175,Laptop 175,Storage,GlobalTech,West,Bangalore_WH,19,427,82,Available,30866553.27
+176,P1176,Server 176,Storage,GlobalTech,East,Bangalore_WH,134,461,58,Available,29955996.67
+177,P1177,Server 177,Networking,SmartSys,East,Mumbai_WH,43,389,64,Available,10423079.95
+178,P1178,Mouse 178,IT Hardware,ITMart,North,Bangalore_WH,66,455,75,Available,34052104.45
+179,P1179,Monitor 179,Peripherals,GlobalTech,North,Mumbai_WH,154,337,80,Available,15157741.02
+180,P1180,Monitor 180,Peripherals,SmartSys,North,Bangalore_WH,79,310,98,Available,12136512.4
+181,P1181,Keyboard 181,Software,GlobalTech,East,Delhi_WH,51,194,66,Available,11940630.16
+182,P1182,Mouse 182,Software,DataHub,South,Chennai_WH,23,263,46,Available,1736260.25
+183,P1183,Printer 183,Software,GlobalTech,West,Chennai_WH,19,476,33,Available,11537097.6
+184,P1184,Monitor 184,Software,DataHub,North,Mumbai_WH,9,122,58,Available,2367494.18
+185,P1185,Laptop 185,IT Hardware,ITMart,West,Mumbai_WH,40,138,69,Available,8611856.88
+186,P1186,Router 186,Networking,SmartSys,North,Mumbai_WH,30,233,40,Available,4658716.17
+187,P1187,Monitor 187,Peripherals,ITMart,West,Bangalore_WH,144,107,28,Available,7748886.5
+188,P1188,Keyboard 188,Peripherals,DataHub,North,Mumbai_WH,139,119,44,Available,5275416.37
+189,P1189,Mouse 189,Networking,DataHub,North,Bangalore_WH,73,229,81,Available,9949569.1
+190,P1190,Server 190,Networking,ITMart,West,Delhi_WH,156,41,93,Reorder Required,1123014.6
+191,P1191,Router 191,IT Hardware,GlobalTech,West,Mumbai_WH,200,74,24,Available,1478910.72
+192,P1192,SSD 192,Storage,DataHub,West,Bangalore_WH,19,457,73,Available,26109876.97
+193,P1193,Keyboard 193,Peripherals,ITMart,West,Mumbai_WH,54,366,55,Available,16374294.66
+194,P1194,Desktop 194,Peripherals,DataHub,North,Kolkata_WH,75,321,79,Available,9678878.67
+195,P1195,Desktop 195,Storage,GlobalTech,North,Kolkata_WH,199,103,55,Available,2582874.35
+196,P1196,Server 196,IT Hardware,SmartSys,East,Bangalore_WH,133,33,34,Reorder Required,1406476.17
+197,P1197,Router 197,Networking,ITMart,South,Chennai_WH,146,132,84,Available,4105148.52
+198,P1198,SSD 198,Storage,TechSupplier,South,Bangalore_WH,192,90,74,Available,3826636.2
+199,P1199,Desktop 199,Software,TechSupplier,North,Bangalore_WH,95,236,55,Available,17417932.8
+200,P1200,Laptop 200,Software,GlobalTech,East,Chennai_WH,72,431,41,Available,29248397.01
+201,P1201,Server 201,Networking,SmartSys,South,Chennai_WH,197,483,97,Available,34414836.75
+202,P1202,Monitor 202,Peripherals,TechSupplier,South,Chennai_WH,130,262,42,Available,8341849.44
+203,P1203,Mouse 203,IT Hardware,DataHub,West,Kolkata_WH,16,385,27,Available,27899221.35
+204,P1204,SSD 204,Networking,ITMart,North,Chennai_WH,134,11,59,Reorder Required,822697.37
+205,P1205,SSD 205,Networking,SmartSys,South,Chennai_WH,195,66,47,Available,4748733
+206,P1206,Mouse 206,Peripherals,GlobalTech,East,Kolkata_WH,185,400,24,Available,11644916
+207,P1207,Server 207,Peripherals,ITMart,South,Delhi_WH,85,268,89,Available,6483335.4
+208,P1208,Mouse 208,Software,SmartSys,South,Delhi_WH,66,31,93,Reorder Required,2106755.04
+209,P1209,Server 209,Networking,GlobalTech,West,Bangalore_WH,100,315,20,Available,17740840.95
+210,P1210,Server 210,Software,DataHub,West,Bangalore_WH,40,64,31,Available,512122.24
+211,P1211,Mouse 211,Networking,TechSupplier,West,Mumbai_WH,42,325,36,Available,13236619.5
+212,P1212,Router 212,Networking,DataHub,West,Bangalore_WH,180,426,23,Available,14017845.24
+213,P1213,Keyboard 213,Peripherals,DataHub,West,Chennai_WH,47,188,76,Available,10122126.8
+214,P1214,Keyboard 214,Storage,ITMart,South,Chennai_WH,24,129,75,Available,2239834.74
+215,P1215,Mouse 215,Software,GlobalTech,West,Delhi_WH,56,231,24,Available,952131.18
+216,P1216,SSD 216,Storage,DataHub,East,Delhi_WH,108,55,23,Available,1735704.3
+217,P1217,Keyboard 217,Networking,TechSupplier,West,Mumbai_WH,146,221,96,Available,7999450.81
+218,P1218,Monitor 218,Software,SmartSys,West,Kolkata_WH,165,250,83,Available,15129125
+219,P1219,Printer 219,IT Hardware,GlobalTech,West,Delhi_WH,178,100,85,Available,2959575
+220,P1220,Keyboard 220,Software,SmartSys,South,Kolkata_WH,117,268,55,Available,19519059.08
+221,P1221,Router 221,Peripherals,ITMart,East,Chennai_WH,94,219,30,Available,11694442.32
+222,P1222,Laptop 222,Networking,DataHub,North,Kolkata_WH,55,153,64,Available,6930130.41
+223,P1223,Router 223,IT Hardware,GlobalTech,East,Mumbai_WH,57,372,99,Available,7327038.48
+224,P1224,Monitor 224,Storage,DataHub,East,Mumbai_WH,117,101,48,Available,7569067.26
+225,P1225,Keyboard 225,Storage,TechSupplier,West,Mumbai_WH,24,245,51,Available,17067893.15
+226,P1226,Router 226,Networking,GlobalTech,North,Chennai_WH,1,130,22,Available,3415172.8
+227,P1227,Server 227,IT Hardware,GlobalTech,West,Kolkata_WH,102,360,50,Available,23518310.4
+228,P1228,Desktop 228,Peripherals,SmartSys,East,Bangalore_WH,105,443,55,Available,9185764.48
+229,P1229,Monitor 229,Storage,ITMart,South,Bangalore_WH,17,277,52,Available,2202219.25
+230,P1230,Desktop 230,Storage,TechSupplier,East,Chennai_WH,134,13,31,Reorder Required,219595.09
+231,P1231,Router 231,Storage,ITMart,North,Kolkata_WH,96,497,22,Available,21920070.69
+232,P1232,Monitor 232,Peripherals,ITMart,North,Mumbai_WH,198,220,64,Available,11035406.8
+233,P1233,Monitor 233,Storage,SmartSys,South,Bangalore_WH,63,406,27,Available,9267112.4
+234,P1234,Desktop 234,Peripherals,ITMart,West,Bangalore_WH,13,353,28,Available,15522532.54
+235,P1235,Monitor 235,Software,DataHub,North,Bangalore_WH,137,432,43,Available,10368237.6
+236,P1236,Switch 236,Software,ITMart,West,Chennai_WH,76,384,50,Available,21737410.56
+237,P1237,Keyboard 237,IT Hardware,DataHub,South,Delhi_WH,199,131,88,Available,5827669.93
+238,P1238,Printer 238,Software,TechSupplier,East,Bangalore_WH,8,44,28,Available,167889.04
+239,P1239,Router 239,Peripherals,ITMart,East,Delhi_WH,150,302,29,Available,6331925.28
+240,P1240,Desktop 240,Peripherals,ITMart,South,Chennai_WH,20,122,60,Available,1036311.92
+241,P1241,Server 241,Networking,SmartSys,West,Mumbai_WH,70,312,24,Available,10432272.24
+242,P1242,SSD 242,Software,GlobalTech,East,Delhi_WH,101,473,99,Available,1293938.8
+243,P1243,Switch 243,Software,GlobalTech,North,Mumbai_WH,122,385,52,Available,28288367.8
+244,P1244,Switch 244,Networking,ITMart,West,Delhi_WH,163,65,76,Reorder Required,347779.9
+245,P1245,Mouse 245,Storage,ITMart,East,Bangalore_WH,65,155,73,Available,8375679.2
+246,P1246,SSD 246,Peripherals,ITMart,East,Mumbai_WH,1,66,85,Reorder Required,3674716.98
+247,P1247,Printer 247,Networking,TechSupplier,South,Mumbai_WH,34,500,83,Available,28241565
+248,P1248,Switch 248,Storage,SmartSys,East,Bangalore_WH,138,410,47,Available,9438843.7
+249,P1249,Keyboard 249,Software,ITMart,North,Chennai_WH,138,84,40,Available,1094574.6
+250,P1250,Laptop 250,Peripherals,GlobalTech,West,Chennai_WH,14,353,50,Available,1870412.86
+251,P1251,Laptop 251,Storage,SmartSys,South,Mumbai_WH,82,487,50,Available,5992768.76
+252,P1252,Laptop 252,Networking,DataHub,North,Delhi_WH,139,180,70,Available,10257764.4
+253,P1253,Monitor 253,IT Hardware,GlobalTech,East,Chennai_WH,191,380,58,Available,18814731
+254,P1254,Printer 254,Storage,ITMart,East,Delhi_WH,1,17,68,Reorder Required,723854.39
+255,P1255,Keyboard 255,Networking,DataHub,West,Kolkata_WH,192,270,22,Available,17422068.6
+256,P1256,Router 256,Peripherals,TechSupplier,North,Chennai_WH,20,84,50,Available,3436443.36
+257,P1257,Monitor 257,Peripherals,TechSupplier,East,Bangalore_WH,13,177,42,Available,13037832.39
+258,P1258,Router 258,Software,TechSupplier,West,Delhi_WH,8,76,58,Available,321260.36
+259,P1259,Router 259,Software,TechSupplier,South,Mumbai_WH,28,470,42,Available,3471048.7
+260,P1260,Switch 260,Peripherals,DataHub,South,Delhi_WH,46,216,58,Available,9503123.04
+261,P1261,Switch 261,Networking,DataHub,South,Chennai_WH,1,145,89,Available,10817884.5
+262,P1262,Router 262,Storage,GlobalTech,North,Bangalore_WH,35,187,91,Available,3534726.36
+263,P1263,Server 263,Storage,TechSupplier,South,Kolkata_WH,25,25,36,Reorder Required,1592370.5
+264,P1264,Desktop 264,Peripherals,GlobalTech,South,Chennai_WH,25,344,27,Available,13606097.84
+265,P1265,Switch 265,Storage,DataHub,East,Mumbai_WH,143,411,27,Available,16542022.53
+266,P1266,SSD 266,Storage,SmartSys,West,Bangalore_WH,130,262,50,Available,11457270.48
+267,P1267,Server 267,Peripherals,TechSupplier,West,Chennai_WH,7,179,42,Available,7432547.19
+268,P1268,Server 268,Peripherals,DataHub,East,Mumbai_WH,11,465,32,Available,11221045.2
+269,P1269,Monitor 269,IT Hardware,GlobalTech,East,Delhi_WH,157,396,64,Available,24052806.36
+270,P1270,Switch 270,Networking,DataHub,South,Mumbai_WH,49,327,54,Available,8056119.15
+271,P1271,Switch 271,Software,GlobalTech,South,Bangalore_WH,135,317,46,Available,15360244.51
+272,P1272,Server 272,Networking,GlobalTech,East,Mumbai_WH,53,18,52,Reorder Required,428216.22
+273,P1273,Laptop 273,Storage,TechSupplier,North,Mumbai_WH,13,99,34,Available,4456983.96
+274,P1274,Server 274,Networking,DataHub,East,Bangalore_WH,44,389,66,Available,5568811.19
+275,P1275,SSD 275,Storage,TechSupplier,South,Chennai_WH,16,409,32,Available,21721139.28
+276,P1276,Keyboard 276,Peripherals,SmartSys,East,Mumbai_WH,152,312,59,Available,23075076.96
+277,P1277,Monitor 277,Software,ITMart,North,Chennai_WH,193,463,44,Available,11898428.65
+278,P1278,Monitor 278,Networking,ITMart,North,Delhi_WH,82,133,69,Available,8932318.57
+279,P1279,SSD 279,IT Hardware,GlobalTech,West,Delhi_WH,16,362,95,Available,15257304.5
+280,P1280,Printer 280,IT Hardware,SmartSys,East,Kolkata_WH,167,14,42,Reorder Required,144802.98
+281,P1281,Monitor 281,IT Hardware,ITMart,West,Chennai_WH,119,460,66,Available,29748885.4
+282,P1282,Printer 282,Storage,GlobalTech,North,Delhi_WH,166,88,98,Reorder Required,103654.32
+283,P1283,SSD 283,Software,ITMart,West,Delhi_WH,136,257,58,Available,14500071.07
+284,P1284,Monitor 284,Networking,TechSupplier,East,Mumbai_WH,128,473,100,Available,21194936.07
+285,P1285,Monitor 285,Software,DataHub,South,Delhi_WH,170,328,37,Available,7784666.72
+286,P1286,Keyboard 286,Storage,DataHub,East,Mumbai_WH,127,54,61,Reorder Required,1823939.64
+287,P1287,SSD 287,Peripherals,DataHub,South,Bangalore_WH,44,46,80,Reorder Required,1938534.76
+288,P1288,Router 288,Peripherals,SmartSys,East,Bangalore_WH,164,286,63,Available,2255710.6
+289,P1289,Keyboard 289,IT Hardware,DataHub,East,Mumbai_WH,36,196,96,Available,3989329.12
+290,P1290,Laptop 290,Storage,TechSupplier,West,Mumbai_WH,101,395,69,Available,4840879.05
+291,P1291,SSD 291,Peripherals,ITMart,West,Delhi_WH,10,395,55,Available,16278949.35
+292,P1292,Monitor 292,Storage,TechSupplier,West,Bangalore_WH,173,79,48,Available,1306912.01
+293,P1293,Printer 293,Storage,TechSupplier,South,Chennai_WH,136,189,67,Available,2253713.49
+294,P1294,Monitor 294,Software,DataHub,West,Kolkata_WH,121,76,61,Available,4034746.52
+295,P1295,Monitor 295,Storage,TechSupplier,East,Delhi_WH,192,398,80,Available,8676973.12
+296,P1296,Keyboard 296,Storage,SmartSys,West,Delhi_WH,60,19,61,Reorder Required,1285406.62
+297,P1297,Keyboard 297,Networking,TechSupplier,West,Chennai_WH,196,256,56,Available,11530524.16
+298,P1298,Laptop 298,Networking,GlobalTech,North,Bangalore_WH,133,379,44,Available,15676053.98
+299,P1299,Printer 299,Peripherals,DataHub,North,Chennai_WH,9,346,52,Available,6846021.74
+300,P1300,Switch 300,Peripherals,GlobalTech,South,Kolkata_WH,183,240,85,Available,2545598.4
+301,P1301,Keyboard 301,Software,SmartSys,North,Delhi_WH,151,168,64,Available,10640678.16
+302,P1302,SSD 302,Storage,DataHub,East,Mumbai_WH,19,168,44,Available,9789077.76
+303,P1303,SSD 303,Software,SmartSys,South,Bangalore_WH,131,100,46,Available,3851074
+304,P1304,Printer 304,Peripherals,ITMart,West,Kolkata_WH,136,256,53,Available,10859072
+305,P1305,Router 305,IT Hardware,DataHub,East,Bangalore_WH,124,223,53,Available,9109447.42
+306,P1306,Mouse 306,Software,DataHub,West,Chennai_WH,98,344,55,Available,11603921.52
+307,P1307,Router 307,Software,SmartSys,North,Chennai_WH,20,214,27,Available,7219409.84
+308,P1308,SSD 308,Storage,DataHub,East,Chennai_WH,41,357,88,Available,7151584.65
+309,P1309,Desktop 309,Networking,ITMart,East,Kolkata_WH,199,215,78,Available,2944749.65
+310,P1310,Monitor 310,Peripherals,SmartSys,North,Chennai_WH,34,59,58,Available,2376227.95
+311,P1311,Desktop 311,Software,DataHub,East,Mumbai_WH,97,79,99,Reorder Required,2523564.94
+312,P1312,Mouse 312,Networking,GlobalTech,North,Chennai_WH,174,463,24,Available,12367035.58
+313,P1313,Mouse 313,Storage,TechSupplier,West,Bangalore_WH,74,349,89,Available,4513299.41
+314,P1314,Laptop 314,IT Hardware,DataHub,North,Chennai_WH,102,96,53,Available,2112267.84
+315,P1315,Monitor 315,IT Hardware,SmartSys,West,Mumbai_WH,170,184,67,Available,13758910.96
+316,P1316,Router 316,Peripherals,DataHub,South,Kolkata_WH,64,80,46,Available,186578.4
+317,P1317,Switch 317,IT Hardware,GlobalTech,West,Mumbai_WH,197,400,60,Available,10135928
+318,P1318,Desktop 318,Software,TechSupplier,South,Chennai_WH,27,128,27,Available,8251119.36
+319,P1319,Desktop 319,IT Hardware,TechSupplier,South,Mumbai_WH,185,253,37,Available,12297216.8
+320,P1320,Desktop 320,IT Hardware,TechSupplier,South,Delhi_WH,12,195,75,Available,4033239.6
+321,P1321,Desktop 321,IT Hardware,SmartSys,North,Mumbai_WH,16,122,30,Available,424063.46
+322,P1322,Desktop 322,Networking,GlobalTech,West,Bangalore_WH,72,437,37,Available,5296523.03
+323,P1323,Printer 323,Software,ITMart,South,Kolkata_WH,151,317,59,Available,17706916.26
+324,P1324,Laptop 324,IT Hardware,TechSupplier,East,Bangalore_WH,28,426,60,Available,23317927.92
+325,P1325,Laptop 325,IT Hardware,GlobalTech,East,Delhi_WH,191,93,73,Available,1300338.09
+326,P1326,Printer 326,Networking,ITMart,East,Chennai_WH,158,211,43,Available,12187708.15
+327,P1327,Laptop 327,Peripherals,SmartSys,East,Bangalore_WH,137,211,50,Available,11583511.76
+328,P1328,Monitor 328,Storage,ITMart,East,Kolkata_WH,195,55,79,Reorder Required,2952081.55
+329,P1329,Server 329,Networking,GlobalTech,West,Bangalore_WH,23,168,98,Available,3191531.28
+330,P1330,Keyboard 330,Networking,ITMart,North,Mumbai_WH,97,38,48,Reorder Required,1406090.06
+331,P1331,Router 331,Networking,SmartSys,North,Mumbai_WH,96,82,29,Available,912354.96
+332,P1332,Monitor 332,Peripherals,SmartSys,South,Kolkata_WH,140,356,29,Available,6210363.04
+333,P1333,SSD 333,Networking,GlobalTech,North,Mumbai_WH,116,41,82,Reorder Required,2702344.44
+334,P1334,Desktop 334,Peripherals,DataHub,South,Chennai_WH,41,164,64,Available,2384327.12
+335,P1335,Router 335,Networking,DataHub,South,Mumbai_WH,57,43,33,Available,2284111.84
+336,P1336,Printer 336,Peripherals,DataHub,South,Delhi_WH,84,295,84,Available,15729287.9
+337,P1337,Monitor 337,Networking,TechSupplier,West,Chennai_WH,13,133,44,Available,4467938.16
+338,P1338,Mouse 338,Networking,TechSupplier,East,Delhi_WH,132,319,30,Available,5232011.51
+339,P1339,Monitor 339,Networking,DataHub,East,Mumbai_WH,195,131,21,Available,1340357.94
+340,P1340,Desktop 340,Storage,ITMart,West,Delhi_WH,187,471,66,Available,33404393.88
+341,P1341,Mouse 341,Networking,ITMart,South,Delhi_WH,60,187,57,Available,665912.61
+342,P1342,Switch 342,Software,SmartSys,North,Kolkata_WH,101,42,41,Available,2499266.7
+343,P1343,Desktop 343,IT Hardware,GlobalTech,West,Bangalore_WH,15,145,79,Available,7512261.5
+344,P1344,Printer 344,Networking,GlobalTech,West,Bangalore_WH,156,208,71,Available,3581695.52
+345,P1345,SSD 345,Storage,ITMart,South,Kolkata_WH,87,490,31,Available,15486097.2
+346,P1346,Router 346,IT Hardware,SmartSys,South,Kolkata_WH,129,99,47,Available,3536178.03
+347,P1347,Server 347,Networking,TechSupplier,East,Delhi_WH,140,82,79,Available,1140626.56
+348,P1348,Server 348,Networking,DataHub,East,Kolkata_WH,134,188,83,Available,7997330.12
+349,P1349,Router 349,Software,DataHub,South,Mumbai_WH,101,337,40,Available,21460874.44
+350,P1350,SSD 350,IT Hardware,GlobalTech,West,Chennai_WH,146,423,74,Available,8206775.28
+351,P1351,Switch 351,Software,ITMart,West,Mumbai_WH,28,181,87,Available,12286636.57
+352,P1352,Keyboard 352,Storage,SmartSys,North,Delhi_WH,41,308,24,Available,21558216.68
+353,P1353,Keyboard 353,IT Hardware,ITMart,South,Bangalore_WH,85,392,29,Available,18636075.92
+354,P1354,Keyboard 354,IT Hardware,DataHub,North,Bangalore_WH,135,46,85,Reorder Required,1651836.54
+355,P1355,Keyboard 355,Storage,DataHub,North,Bangalore_WH,122,182,95,Available,10380812.26
+356,P1356,SSD 356,Networking,ITMart,East,Kolkata_WH,40,462,28,Available,32610168.36
+357,P1357,Desktop 357,IT Hardware,SmartSys,South,Delhi_WH,2,61,58,Available,3409995.16
+358,P1358,Router 358,Storage,TechSupplier,North,Mumbai_WH,182,381,42,Available,21529033.65
+359,P1359,Monitor 359,Networking,GlobalTech,North,Mumbai_WH,12,8,97,Reorder Required,388378.64
+360,P1360,Laptop 360,Peripherals,DataHub,North,Chennai_WH,159,121,30,Available,7152673
+361,P1361,Mouse 361,Networking,DataHub,North,Kolkata_WH,11,102,50,Available,2948349.78
+362,P1362,Laptop 362,Networking,TechSupplier,North,Delhi_WH,190,326,48,Available,17035619
+363,P1363,Keyboard 363,Peripherals,GlobalTech,East,Kolkata_WH,53,298,25,Available,1070714
+364,P1364,Monitor 364,Networking,ITMart,North,Kolkata_WH,81,370,37,Available,18551115.5
+365,P1365,Keyboard 365,Storage,GlobalTech,South,Mumbai_WH,71,396,86,Available,11541895.2
+366,P1366,Monitor 366,Software,ITMart,East,Kolkata_WH,59,487,86,Available,24049048.61
+367,P1367,Laptop 367,IT Hardware,ITMart,South,Kolkata_WH,127,7,64,Reorder Required,33877.41
+368,P1368,Server 368,Networking,TechSupplier,South,Kolkata_WH,187,388,85,Available,23023912.24
+369,P1369,Mouse 369,Peripherals,GlobalTech,East,Kolkata_WH,39,235,21,Available,6314381.85
+370,P1370,Printer 370,Software,TechSupplier,East,Delhi_WH,93,197,32,Available,5270274.02
+371,P1371,Server 371,Networking,DataHub,East,Mumbai_WH,13,290,90,Available,393967.9
+372,P1372,Switch 372,IT Hardware,ITMart,East,Mumbai_WH,15,320,61,Available,10173689.6
+373,P1373,Server 373,Networking,SmartSys,East,Kolkata_WH,3,146,53,Available,3402370.86
+374,P1374,Monitor 374,IT Hardware,ITMart,East,Delhi_WH,123,211,38,Available,1162282.95
+375,P1375,Monitor 375,Peripherals,GlobalTech,West,Chennai_WH,168,447,88,Available,23639076.48
+376,P1376,Router 376,IT Hardware,GlobalTech,North,Mumbai_WH,99,377,78,Available,10801121.63
+377,P1377,Keyboard 377,Peripherals,DataHub,East,Mumbai_WH,7,369,56,Available,11017690.56
+378,P1378,Printer 378,Software,SmartSys,North,Mumbai_WH,59,344,34,Available,15325069.28
+379,P1379,Laptop 379,Peripherals,DataHub,East,Kolkata_WH,168,364,84,Available,926645.72
+380,P1380,Keyboard 380,Networking,DataHub,South,Kolkata_WH,120,201,99,Available,8101051.74
+381,P1381,Desktop 381,IT Hardware,ITMart,South,Kolkata_WH,195,189,73,Available,8595324.99
+382,P1382,Laptop 382,IT Hardware,ITMart,South,Mumbai_WH,138,55,72,Reorder Required,214431.25
+383,P1383,Keyboard 383,Peripherals,TechSupplier,South,Bangalore_WH,184,138,93,Available,9673742.04
+384,P1384,Switch 384,IT Hardware,SmartSys,East,Chennai_WH,84,386,69,Available,9050511.12
+385,P1385,Mouse 385,Storage,ITMart,East,Delhi_WH,57,370,43,Available,17125827.4
+386,P1386,Router 386,Software,DataHub,South,Delhi_WH,110,176,60,Available,9381526.88
+387,P1387,Printer 387,Storage,TechSupplier,West,Kolkata_WH,128,123,92,Available,6447602.19
+388,P1388,Printer 388,Networking,TechSupplier,North,Bangalore_WH,173,29,94,Reorder Required,1184401.47
+389,P1389,Server 389,IT Hardware,DataHub,North,Mumbai_WH,172,160,90,Available,7176646.4
+390,P1390,Router 390,Storage,GlobalTech,North,Bangalore_WH,53,310,30,Available,5454496.5
+391,P1391,Router 391,Storage,DataHub,South,Delhi_WH,104,443,37,Available,33105815.28
+392,P1392,Monitor 392,Peripherals,TechSupplier,South,Chennai_WH,93,198,63,Available,13649098.32
+393,P1393,Desktop 393,Peripherals,DataHub,East,Chennai_WH,81,125,22,Available,2258881.25
+394,P1394,Switch 394,Storage,DataHub,East,Bangalore_WH,49,278,61,Available,4136153.5
+395,P1395,Desktop 395,IT Hardware,GlobalTech,East,Delhi_WH,157,168,94,Available,12132553.44
+396,P1396,Laptop 396,Peripherals,SmartSys,South,Delhi_WH,112,160,71,Available,968112
+397,P1397,Server 397,Peripherals,DataHub,East,Chennai_WH,78,285,63,Available,16982218.05
+398,P1398,Mouse 398,Software,GlobalTech,South,Delhi_WH,62,223,45,Available,3635094.01
+399,P1399,SSD 399,Storage,TechSupplier,North,Mumbai_WH,104,378,30,Available,25018776.72
+400,P1400,Switch 400,Networking,ITMart,East,Delhi_WH,39,206,32,Available,12494717.82
+401,P1401,Mouse 401,Networking,DataHub,West,Kolkata_WH,78,206,44,Available,12845620.28
+402,P1402,SSD 402,Software,GlobalTech,West,Mumbai_WH,162,82,32,Available,4920485.44
+403,P1403,Switch 403,Networking,SmartSys,North,Delhi_WH,21,117,76,Available,6926915.97
+404,P1404,Switch 404,Storage,ITMart,North,Mumbai_WH,195,235,57,Available,11731959.05
+405,P1405,Desktop 405,Software,ITMart,North,Mumbai_WH,10,500,32,Available,7781545
+406,P1406,Printer 406,IT Hardware,SmartSys,South,Mumbai_WH,132,115,22,Available,220824.15
+407,P1407,Laptop 407,IT Hardware,TechSupplier,West,Mumbai_WH,32,418,36,Available,8203178.94
+408,P1408,Desktop 408,IT Hardware,TechSupplier,East,Delhi_WH,18,322,55,Available,20675829.3
+409,P1409,Switch 409,Software,SmartSys,North,Chennai_WH,118,78,91,Reorder Required,3855576.66
+410,P1410,Laptop 410,IT Hardware,SmartSys,South,Bangalore_WH,15,201,74,Available,6428066.43
+411,P1411,Keyboard 411,IT Hardware,ITMart,South,Bangalore_WH,189,340,61,Available,16398733.8
+412,P1412,Laptop 412,IT Hardware,DataHub,South,Delhi_WH,92,110,98,Available,6348903
+413,P1413,Switch 413,Storage,TechSupplier,West,Kolkata_WH,104,330,28,Available,19944817.2
+414,P1414,Server 414,Networking,DataHub,East,Mumbai_WH,189,476,54,Available,22038533.44
+415,P1415,Mouse 415,Peripherals,ITMart,South,Bangalore_WH,34,356,88,Available,20174160.44
+416,P1416,Keyboard 416,IT Hardware,GlobalTech,East,Mumbai_WH,97,79,75,Available,770040.65
+417,P1417,Printer 417,Storage,GlobalTech,North,Delhi_WH,153,218,58,Available,12043041.58
+418,P1418,Server 418,IT Hardware,GlobalTech,South,Mumbai_WH,195,408,36,Available,26659442.16
+419,P1419,Mouse 419,Storage,GlobalTech,East,Delhi_WH,110,476,38,Available,18212621.56
+420,P1420,Keyboard 420,Peripherals,GlobalTech,East,Bangalore_WH,99,12,43,Reorder Required,747858.24
+421,P1421,Monitor 421,Peripherals,GlobalTech,West,Bangalore_WH,32,117,33,Available,2494271.52
+422,P1422,Printer 422,Networking,ITMart,West,Chennai_WH,128,258,92,Available,7811290.56
+423,P1423,Router 423,Storage,GlobalTech,West,Kolkata_WH,78,68,84,Reorder Required,68988.04
+424,P1424,Keyboard 424,Peripherals,GlobalTech,East,Delhi_WH,175,42,81,Reorder Required,2316847.68
+425,P1425,Desktop 425,Storage,GlobalTech,South,Kolkata_WH,75,66,69,Reorder Required,3241089.06
+426,P1426,Router 426,Storage,ITMart,East,Delhi_WH,98,64,40,Available,2564103.68
+427,P1427,Switch 427,Software,GlobalTech,South,Chennai_WH,105,109,48,Available,3005632.49
+428,P1428,SSD 428,Peripherals,DataHub,West,Delhi_WH,1,436,94,Available,501631.08
+429,P1429,Switch 429,Software,DataHub,West,Kolkata_WH,41,99,35,Available,665392.86
+430,P1430,Monitor 430,Software,ITMart,South,Delhi_WH,187,359,27,Available,20667752.06
+431,P1431,Printer 431,IT Hardware,GlobalTech,North,Chennai_WH,126,153,24,Available,4614170.94
+432,P1432,Switch 432,IT Hardware,SmartSys,East,Bangalore_WH,1,377,22,Available,21936427.37
+433,P1433,Switch 433,IT Hardware,DataHub,West,Delhi_WH,77,56,47,Available,1596821.52
+434,P1434,SSD 434,Peripherals,TechSupplier,North,Delhi_WH,44,403,72,Available,11260065.83
+435,P1435,SSD 435,Peripherals,SmartSys,West,Chennai_WH,105,154,75,Available,2788109.94
+436,P1436,Server 436,Storage,DataHub,West,Delhi_WH,87,272,75,Available,4719844.64
+437,P1437,Server 437,Software,ITMart,East,Mumbai_WH,106,386,61,Available,17787045.98
+438,P1438,Monitor 438,Software,GlobalTech,South,Bangalore_WH,164,219,84,Available,14361923.64
+439,P1439,SSD 439,Networking,DataHub,West,Delhi_WH,193,65,99,Reorder Required,1246934.65
+440,P1440,Printer 440,IT Hardware,ITMart,West,Bangalore_WH,76,236,30,Available,13669086.96
+441,P1441,Mouse 441,IT Hardware,GlobalTech,West,Kolkata_WH,164,58,92,Reorder Required,1330130.82
+442,P1442,Monitor 442,Storage,GlobalTech,North,Mumbai_WH,22,25,43,Reorder Required,558638.75
+443,P1443,SSD 443,Networking,ITMart,West,Kolkata_WH,41,210,80,Available,1737414
+444,P1444,Keyboard 444,Peripherals,DataHub,West,Delhi_WH,7,474,29,Available,23175002.34
+445,P1445,Monitor 445,Storage,TechSupplier,South,Delhi_WH,59,323,26,Available,10846834.19
+446,P1446,Keyboard 446,Storage,DataHub,East,Chennai_WH,78,181,75,Available,10458876.85
+447,P1447,SSD 447,Peripherals,DataHub,West,Bangalore_WH,49,339,99,Available,18271703.37
+448,P1448,Laptop 448,Software,DataHub,North,Mumbai_WH,162,98,80,Available,1998056.34
+449,P1449,Mouse 449,Storage,DataHub,South,Chennai_WH,171,160,73,Available,3146585.6
+450,P1450,Keyboard 450,IT Hardware,SmartSys,East,Kolkata_WH,17,479,95,Available,21860956.46
+451,P1451,Switch 451,Peripherals,ITMart,West,Mumbai_WH,81,451,55,Available,16580122.02
+452,P1452,Desktop 452,Peripherals,GlobalTech,North,Bangalore_WH,45,359,75,Available,15454716.65
+453,P1453,SSD 453,IT Hardware,DataHub,South,Kolkata_WH,141,80,71,Available,5910650.4
+454,P1454,Desktop 454,Peripherals,ITMart,North,Delhi_WH,30,69,24,Available,4460211.75
+455,P1455,Laptop 455,IT Hardware,DataHub,South,Delhi_WH,143,432,96,Available,25277123.52
+456,P1456,Switch 456,Storage,ITMart,South,Mumbai_WH,197,347,86,Available,12188892.03
+457,P1457,Keyboard 457,Networking,GlobalTech,North,Bangalore_WH,34,234,87,Available,11115875.16
+458,P1458,Mouse 458,Software,TechSupplier,East,Delhi_WH,72,86,38,Available,1117643.1
+459,P1459,Desktop 459,Software,ITMart,North,Mumbai_WH,197,29,71,Reorder Required,1153909.13
+460,P1460,Switch 460,IT Hardware,ITMart,East,Bangalore_WH,131,85,36,Available,677816.35
+461,P1461,Printer 461,Software,TechSupplier,North,Bangalore_WH,129,56,89,Reorder Required,1933280.16
+462,P1462,Printer 462,Software,TechSupplier,South,Delhi_WH,78,238,92,Available,298756.64
+463,P1463,Switch 463,Software,TechSupplier,West,Kolkata_WH,192,170,38,Available,11286952.8
+464,P1464,Keyboard 464,Storage,DataHub,East,Bangalore_WH,59,425,84,Available,2232074.5
+465,P1465,Mouse 465,Software,DataHub,South,Mumbai_WH,78,254,80,Available,14618682.98
+466,P1466,Desktop 466,Peripherals,SmartSys,South,Delhi_WH,193,92,45,Available,5460091.44
+467,P1467,Server 467,Storage,ITMart,South,Mumbai_WH,81,36,58,Reorder Required,1602266.76
+468,P1468,SSD 468,Software,TechSupplier,South,Mumbai_WH,82,353,90,Available,22942956.13
+469,P1469,Desktop 469,Software,SmartSys,East,Delhi_WH,135,455,66,Available,20470686.6
+470,P1470,Switch 470,Peripherals,DataHub,East,Delhi_WH,86,177,51,Available,9674887.26
+471,P1471,Monitor 471,IT Hardware,ITMart,North,Delhi_WH,105,362,20,Available,12105515.3
+472,P1472,Mouse 472,Peripherals,DataHub,South,Kolkata_WH,27,230,64,Available,13681697.2
+473,P1473,Server 473,Networking,ITMart,East,Mumbai_WH,113,420,64,Available,1016458.8
+474,P1474,Keyboard 474,Peripherals,ITMart,East,Mumbai_WH,10,476,78,Available,2422078.4
+475,P1475,Desktop 475,IT Hardware,TechSupplier,West,Mumbai_WH,170,239,81,Available,7697597.28
+476,P1476,Switch 476,Software,TechSupplier,South,Delhi_WH,113,441,42,Available,14752609.83
+477,P1477,Keyboard 477,IT Hardware,TechSupplier,North,Chennai_WH,23,135,63,Available,7032190.5
+478,P1478,Router 478,Networking,TechSupplier,East,Chennai_WH,34,103,35,Available,6869810.57
+479,P1479,Desktop 479,Networking,SmartSys,South,Delhi_WH,13,30,73,Reorder Required,326965.8
+480,P1480,Server 480,IT Hardware,TechSupplier,South,Bangalore_WH,123,255,76,Available,5749673.7
+481,P1481,Router 481,IT Hardware,TechSupplier,East,Chennai_WH,52,416,39,Available,21733362.56
+482,P1482,Printer 482,Peripherals,TechSupplier,East,Bangalore_WH,155,398,87,Available,7849403.76
+483,P1483,Laptop 483,Storage,GlobalTech,South,Mumbai_WH,183,122,86,Available,2549165.6
+484,P1484,Monitor 484,Peripherals,DataHub,South,Mumbai_WH,98,30,64,Reorder Required,1636886.7
+485,P1485,Keyboard 485,Software,ITMart,North,Bangalore_WH,165,378,72,Available,17173148.58
+486,P1486,Router 486,Storage,TechSupplier,South,Chennai_WH,102,71,92,Reorder Required,1617520.58
+487,P1487,Monitor 487,Software,GlobalTech,North,Chennai_WH,83,61,50,Available,338688.47
+488,P1488,SSD 488,Peripherals,GlobalTech,East,Kolkata_WH,86,236,62,Available,7083186
+489,P1489,Mouse 489,Software,TechSupplier,West,Mumbai_WH,154,186,87,Available,3922487.04
+490,P1490,Keyboard 490,Storage,DataHub,East,Bangalore_WH,127,320,22,Available,21473516.8
+491,P1491,Mouse 491,Software,ITMart,West,Mumbai_WH,114,113,90,Available,6544684.28
+492,P1492,Desktop 492,Software,SmartSys,South,Delhi_WH,42,61,60,Available,3653081.38
+493,P1493,Server 493,Networking,SmartSys,East,Chennai_WH,152,94,55,Available,535901.52
+494,P1494,SSD 494,Networking,DataHub,West,Mumbai_WH,158,128,58,Available,9137163.52
+495,P1495,Server 495,Storage,ITMart,North,Delhi_WH,20,189,21,Available,1307407.5
+496,P1496,Laptop 496,Storage,SmartSys,East,Bangalore_WH,77,212,68,Available,14675095.8
+497,P1497,Laptop 497,Networking,TechSupplier,South,Delhi_WH,8,401,48,Available,21922457.47
+498,P1498,Monitor 498,Software,TechSupplier,South,Mumbai_WH,170,185,96,Available,5888544.45
+499,P1499,Printer 499,Storage,SmartSys,East,Bangalore_WH,37,209,42,Available,7978988.82
+500,P1500,Desktop 500,Storage,DataHub,North,Mumbai_WH,90,213,87,Available,14710374.27

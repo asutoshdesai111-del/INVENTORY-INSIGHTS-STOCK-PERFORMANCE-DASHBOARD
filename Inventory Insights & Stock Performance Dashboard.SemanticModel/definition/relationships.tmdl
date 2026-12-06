@@ -1,0 +1,5 @@
+relationship 1d5cd764-8c74-4c23-bd96-059ece06fda9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Total_InventoryTable.Date
+	toColumn: LocalDateTable_05a03c01-0f63-431f-b95a-ab8b8f7d0d65.Date
+

@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Total_InventoryTable"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Total_InventoryTable
+ref table DateTableTemplate_f93ea201-8cf2-4e0a-8d96-27133f4cd54c
+ref table LocalDateTable_05a03c01-0f63-431f-b95a-ab8b8f7d0d65
+
+ref cultureInfo en-US
+

@@ -1,0 +1,148 @@
+{
+  "name": "Inventory Enterprise",
+  "dataColors": [
+    "#2F80ED",
+    "#27AE9B",
+    "#F2B84B",
+    "#D9534F",
+    "#6C7A99",
+    "#56A3D9",
+    "#8CC8B5",
+    "#A7B4C8"
+  ],
+  "background": "#F3F6FA",
+  "foreground": "#263445",
+  "tableAccent": "#17365D",
+  "good": "#27AE9B",
+  "neutral": "#F2B84B",
+  "bad": "#D9534F",
+  "maximum": "#2F80ED",
+  "center": "#F2B84B",
+  "minimum": "#E45B64",
+  "textClasses": {
+    "callout": {
+      "fontSize": 22,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#172B4D"
+    },
+    "title": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#20334D"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#20334D"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#62738A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "show": true,
+            "fontFace": "Segoe UI Semibold",
+            "fontSize": 13,
+            "color": {
+              "solid": {
+                "color": "#20334D"
+              }
+            },
+            "alignment": "left",
+            "titleWrap": true
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DCE4EE"
+              }
+            },
+            "radius": 8,
+            "width": 1
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "categoryAxis": [
+          {
+            "fontFace": "Segoe UI",
+            "fontSize": 9,
+            "labelColor": {
+              "solid": {
+                "color": "#64748B"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E9EEF5"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "fontFace": "Segoe UI",
+            "fontSize": 9,
+            "labelColor": {
+              "solid": {
+                "color": "#64748B"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E9EEF5"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "fontFace": "Segoe UI",
+            "fontSize": 9,
+            "labelColor": {
+              "solid": {
+                "color": "#44546A"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EAF0F6"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Inventory Insights & Stock Performance Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a6d6c1cb-6c1a-492f-ae63-22781d81d8bf"
+  }
+}

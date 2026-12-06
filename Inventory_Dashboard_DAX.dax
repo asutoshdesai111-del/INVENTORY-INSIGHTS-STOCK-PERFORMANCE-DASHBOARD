@@ -1,0 +1,266 @@
+/*
+IT INVENTORY DASHBOARD — DAX MEASURES
+Source workbook: IT_Inventory_Management_Dataset.xlsx
+Power BI table name assumed below: 'IT Inventory Data'
+
+HOW TO USE
+1. Import the "IT Inventory Data" sheet from IT_Inventory_PowerBI_Ready.xlsx.
+2. In Power BI, rename the imported table to: IT Inventory Data
+3. Select Modeling > New measure and paste each measure separately.
+4. Set currency measures to INR and percentage measures to Percentage format.
+
+IMPORTANT SOURCE LIMITATION
+The supplied dataset has Asset ID, IT Product, Product Name, Category, Quantity,
+Unit Price (INR), Total Value (INR), Vendor, Serial Number, State, Month + Year,
+Status, Condition, Assigned Department, Record Status, Reporting Date,
+Reporting Year, and Reporting Month Number.
+
+It does NOT contain Supplier, Region, Warehouse, Closing Stock, Reorder Level,
+or a Reorder Required flag. Therefore closing-stock, reorder, and warehouse-level
+visuals cannot be calculated accurately from this source.
+*/
+
+-- =========================================================
+-- 1. KPI MEASURES
+-- =========================================================
+
+Total Asset Records =
+COUNTROWS ( 'IT Inventory Data' )
+
+Total Quantity =
+SUM ( 'IT Inventory Data'[Quantity] )
+
+Total Inventory Value (INR) =
+SUM ( 'IT Inventory Data'[Total Value (INR)] )
+
+Unique Products =
+DISTINCTCOUNT ( 'IT Inventory Data'[Product Name] )
+
+States Covered =
+DISTINCTCOUNT ( 'IT Inventory Data'[State] )
+
+Assets In Use =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Status] = "In Use"
+)
+
+Assets In Stock =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Status] = "In Stock"
+)
+
+Retired Asset Records =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Status] = "Retired"
+)
+
+Assets Needing Repair =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Condition] = "Needs Repair"
+)
+
+-- =========================================================
+-- 2. VALUE AND QUANTITY ANALYSIS
+-- =========================================================
+
+Average Unit Price (INR) =
+AVERAGE ( 'IT Inventory Data'[Unit Price (INR)] )
+
+Average Value per Asset Record (INR) =
+DIVIDE ( [Total Inventory Value (INR)], [Total Asset Records], 0 )
+
+Inventory Value Share % =
+DIVIDE (
+    [Total Inventory Value (INR)],
+    CALCULATE (
+        [Total Inventory Value (INR)],
+        ALL ( 'IT Inventory Data'[Category] )
+    ),
+    0
+)
+
+Quantity Share % =
+DIVIDE (
+    [Total Quantity],
+    CALCULATE (
+        [Total Quantity],
+        ALL ( 'IT Inventory Data'[Category] )
+    ),
+    0
+)
+
+-- =========================================================
+-- 3. CATEGORY VISUALS
+-- =========================================================
+-- Pie chart: Legend = Category; Values = [Total Quantity]
+
+Category Inventory Value (INR) =
+[Total Inventory Value (INR)]
+
+Category Asset Records =
+[Total Asset Records]
+
+-- =========================================================
+-- 4. STATE / REGION-STYLE COMPARISON
+-- =========================================================
+-- Use State as the geographic grouping available in the source.
+-- Bar chart Axis = State; Values = [Total Quantity]
+
+Quantity by State =
+[Total Quantity]
+
+Inventory Value by State (INR) =
+[Total Inventory Value (INR)]
+
+-- =========================================================
+-- 5. STATUS ANALYSIS
+-- =========================================================
+
+In Stock Quantity =
+CALCULATE (
+    [Total Quantity],
+    'IT Inventory Data'[Status] = "In Stock"
+)
+
+In Use Quantity =
+CALCULATE (
+    [Total Quantity],
+    'IT Inventory Data'[Status] = "In Use"
+)
+
+Retired Quantity =
+CALCULATE (
+    [Total Quantity],
+    'IT Inventory Data'[Status] = "Retired"
+)
+
+-- =========================================================
+-- 6. MONTHLY TREND
+-- =========================================================
+-- Use Reporting Date on the X-axis (Month level).
+-- Sort Reporting Date ascending.
+
+Monthly Quantity =
+[Total Quantity]
+
+Monthly Inventory Value (INR) =
+[Total Inventory Value (INR)]
+
+Monthly Asset Records =
+[Total Asset Records]
+
+Previous Month Quantity =
+CALCULATE (
+    [Total Quantity],
+    DATEADD ( 'IT Inventory Data'[Reporting Date], -1, MONTH )
+)
+
+Month-over-Month Quantity Change =
+[Total Quantity] - [Previous Month Quantity]
+
+Month-over-Month Quantity Change % =
+DIVIDE (
+    [Month-over-Month Quantity Change],
+    [Previous Month Quantity],
+    0
+)
+
+-- =========================================================
+-- 7. TOP PRODUCTS
+-- =========================================================
+
+Top Product Quantity =
+[Total Quantity]
+
+Top Product Inventory Value (INR) =
+[Total Inventory Value (INR)]
+
+-- =========================================================
+-- 8. CONDITION / DATA QUALITY
+-- =========================================================
+
+Good Condition Records =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Condition] = "Good"
+)
+
+Fair Condition Records =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Condition] = "Fair"
+)
+
+Needs Repair Records =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Condition] = "Needs Repair"
+)
+
+Active Records =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Record Status] = "Active"
+)
+
+Inactive Records =
+CALCULATE (
+    [Total Asset Records],
+    'IT Inventory Data'[Record Status] = "Inactive"
+)
+
+-- =========================================================
+-- 9. OPTIONAL DATE TABLE
+-- =========================================================
+
+Calendar =
+ADDCOLUMNS (
+    CALENDAR (
+        MIN ( 'IT Inventory Data'[Reporting Date] ),
+        MAX ( 'IT Inventory Data'[Reporting Date] )
+    ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "MMM" ),
+    "Month Year", FORMAT ( [Date], "MMM yyyy" ),
+    "Year Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+)
+
+-- After creating Calendar:
+-- 1. Mark Calendar[Date] as the date table.
+-- 2. Create a one-to-many relationship from Calendar[Date]
+--    to 'IT Inventory Data'[Reporting Date].
+-- 3. Sort Calendar[Month] by Calendar[Month Number].
+-- 4. Sort Calendar[Month Year] by Calendar[Year Month Sort].
+
+-- =========================================================
+-- 10. VISUAL BUILD RECOMMENDATION
+-- =========================================================
+-- KPI cards:
+--   Total Asset Records | Total Quantity | Total Inventory Value (INR)
+--   Unique Products | States Covered | Assets In Stock
+--
+-- Pie chart:
+--   Legend: Category | Values: Total Quantity
+--
+-- Horizontal bar chart:
+--   Y-axis: State | X-axis: Total Quantity
+--
+-- Column chart:
+--   X-axis: Category | Y-axis: Total Inventory Value (INR)
+--
+-- Detail table:
+--   Asset ID, Product Name, Category, Vendor, State, Quantity,
+--   Unit Price (INR), Total Value (INR), Status, Condition
+--
+-- Line chart:
+--   X-axis: Calendar[Month Year] | Y-axis: Monthly Quantity
+--
+-- Reorder / Closing Stock:
+--   Not supported by the current source. Add real Closing Stock,
+--   Reorder Level, Supplier, Warehouse, and Region fields before
+--   building those visuals.

@@ -215,27 +215,6 @@ monitoring and historical inventory review.
 -   **Interactive exploration:** Slicers help users investigate the
     inventory from different perspectives.
 
-## Repository Contents
-
-A project-ready Power BI report is included in this repository:
-
-``` text
-Inventory Insights & Stock Performance Dashboard.pbip
-Inventory Insights & Stock Performance Dashboard.Report/
-Inventory Insights & Stock Performance Dashboard.SemanticModel/
-INVENTORY REGISTER    LOWEST CLOSING STOCK FIRST.csv
-images/inventory-dashboard.png
-```
-
-The semantic model currently references an Excel source file at the
-original author's local path. After cloning, update the source in
-`Inventory Insights & Stock Performance Dashboard.SemanticModel/definition/tables/Total_InventoryTable.tmdl`
-to the location of the included CSV (or an equivalent workbook) before
-refreshing the model.
-
-The existing `Inventory_Dashboard_DAX.dax` file contains reference
-measures for a separate IT-asset model; it is not used by this report.
-
 ## Notes
 
 -   KPI values and chart results depend on the dataset and the filters
